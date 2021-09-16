@@ -1,20 +1,53 @@
 body {
-  background-color: lightgrey;
+  font-family: sans-serif;
+  background-color: #fffdbe;
 }
 
 h1 {
-  color: black;
+  color: #848116;
+  font-size: 26px;
+  font-family: cursive;
 }
 
 h2 {
-  color: black;
+  color: #848116;
+  font-size: 14pt;
 }
 
 p {
-  color: black;
-  background-color: white;
+  color: #b2ad0e;
 }
 
 li {
-  color: black;
+  color: #b2ad0e;
+}
+
+em {
+  font-style: normal; /* removes italics */
+  font-weight: bold; /* adds bold */
+}
+
+a {
+  color: #e7b911;
+}
+
+blockquote {
+  border-left: 3px solid #acb083;
+}
+
+p em {
+  font-weight: normal;
+  text-decoration: underline;
+}
+
+p q {
+  font-style: italic;
+}
+
+figure img {
+  border-radius: 8px;
+}
+
+nav li {
+  list-style: none;
 }
