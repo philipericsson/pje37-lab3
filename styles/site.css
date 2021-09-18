@@ -1,20 +1,44 @@
 body {
-  background-color: lightgrey;
+  background-color: #dfe6df;
+  font-family: sans-serif;
 }
 
 h1 {
   color: black;
+  font-stretch: extra-expanded;
 }
 
 h2 {
   color: black;
+  font-stretch: extra-expanded;
 }
 
 p {
   color: black;
-  background-color: white;
+  background-color: #70ec71;
 }
 
 li {
   color: black;
+  background-color: #70ec71;
+}
+
+ol {
+  color: black;
+  background-color: #70ec71;
+}
+
+ul {
+  color: black;
+  background-color: #70ec71;
+}
+
+em {
+  font-style: normal; /* removes italics */
+  font-weight: bold; /* adds bold */
+}
+
+.safety p {
+  color: red;
+  background-color: #dfe6df;
 }
